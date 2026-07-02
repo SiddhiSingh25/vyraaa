@@ -52,7 +52,7 @@ export default function ComingSoonPage() {
             <HeroCopy itemVariants={itemVariants} />
 
             {/* Reveals the bottle from the background photo on small screens */}
-            <div className="h-[5vh] w-full  md:hidden" aria-hidden="true" />
+            <div className="h-[3vh] w-full  md:hidden" aria-hidden="true" />
 
             <div className="flex flex-col items-center gap-5 sm:gap-9 md:mt-10 md:items-start md:gap-10">
               <FeatureIcons itemVariants={itemVariants} />
