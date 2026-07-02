@@ -86,35 +86,35 @@ const FEATURES = [
 
 export default function FeatureIcons({ itemVariants }) {
   return (
-    <motion.ul
-      variants={itemVariants}
-      className=" items-start justify-center flex gap-8 sm:gap-10 md:justify-start md:gap-12"
-    >
-      {FEATURES.map((feature) => {
-        const Icon = feature.icon;
+  <motion.ul
+  variants={itemVariants}
+  className="flex items-start justify-center gap-5 sm:gap-8 md:justify-start md:gap-12"
+>
+  {FEATURES.map((feature) => {
+    const Icon = feature.icon;
 
-        return (
-          <li
-            key={feature.label}
-            className="flex flex-col items-center gap-3 md:items-start"
-          >
-            <span className="relative flex h-14 w-14 items-center justify-center rounded-full sm:h-16 sm:w-16">
-              {/* Glow */}
-              <span className="absolute inset-0 rounded-full bg-white/70 shadow-[0_6px_22px_rgba(185,122,78,0.16)] animate-glow" />
+    return (
+      <li
+        key={feature.label}
+        className="flex flex-col items-center gap-2 sm:gap-3 md:items-start"
+      >
+        <span className="relative flex h-11 w-11 items-center justify-center rounded-full sm:h-14 sm:w-14 md:h-16 md:w-16">
+          {/* Glow */}
+          <span className="absolute inset-0 rounded-full bg-white/70 shadow-[0_6px_22px_rgba(185,122,78,0.16)] animate-glow" />
 
-              {/* Soft Ring */}
-              <span className="absolute inset-0 rounded-full border border-copper/10" />
+          {/* Soft Ring */}
+          <span className="absolute inset-0 rounded-full border border-copper/10" />
 
-              {/* Icon */}
-              <Icon className="relative z-10 h-6 w-6 text-copper sm:h-7 sm:w-7" />
-            </span>
+          {/* Icon */}
+          <Icon className="relative z-10 h-5 w-5 text-copper sm:h-6 sm:w-6 md:h-7 md:w-7" />
+        </span>
 
-            <span className="max-w-[7rem] text-center text-[11px] font-light tracking-[0.15em] uppercase text-ink/70 sm:text-xs md:text-left">
-              {feature.label}
-            </span>
-          </li>
-        );
-      })}
-    </motion.ul>
+        <span className="max-w-[4.8rem] sm:max-w-[6rem] md:max-w-[7rem] text-center text-[9px] sm:text-[11px] md:text-xs font-light tracking-[0.08em] sm:tracking-[0.15em] uppercase leading-tight text-ink/70 md:text-left">
+          {feature.label}
+        </span>
+      </li>
+    );
+  })}
+</motion.ul>
   );
 }

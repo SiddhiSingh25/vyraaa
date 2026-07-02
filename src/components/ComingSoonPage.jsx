@@ -54,7 +54,7 @@ export default function ComingSoonPage() {
             {/* Reveals the bottle from the background photo on small screens */}
             {/* <div className="h-[26vh] w-full sm:h-[30vh] mhidden" aria-hidden="true" /> */}
 
-            <div className="flex flex-col items-center gap-8 sm:gap-9 md:mt-10 md:items-start md:gap-10">
+            <div className="flex flex-col items-center gap-5 sm:gap-9 md:mt-10 md:items-start md:gap-10">
               <FeatureIcons itemVariants={itemVariants} />
             </div>
           </div>
