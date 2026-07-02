@@ -12,7 +12,7 @@ export default function BackgroundLayer({ reduceMotion = false }) {
       <motion.div
         className="absolute inset-[-3%] bg-center bg-no-repeat will-change-transform
           bg-[url('/mobile-bg.png')] bg-cover
-          md:bg-[url('/desktop-bg.png')]"
+          md:bg-[url('/tablet-bg.png')]  lg:bg-[url('/desktop-bg.png')]  "
         initial={{ scale: 1.04, x: 0, y: 0 }}
         animate={
           reduceMotion
